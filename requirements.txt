@@ -1,7 +1,8 @@
-streamlit
-langchain-together
-langchain
-langchain-community
-langchain-text-splitters
-PyPDF2
-python-docx
+streamlit==1.38.0
+langchain-together==0.2.0
+langchain==0.3.7
+langchain-community==0.3.5
+langchain-core==0.3.15
+langchain-text-splitters==0.3.2
+PyPDF2==3.0.1
+python-docx==1.1.2
